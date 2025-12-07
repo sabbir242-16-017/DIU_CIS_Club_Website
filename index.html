@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CIS Club</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+</head>
+<body>
+  <!-- Header Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+  <a href="index.html"><img src="asset/logo.png" alt="CIS Club Logo"></a>
+</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="committee.html">Present Committee</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#" class="login-btn">Login</a></li>
+      </ul>
+      <div class="menu-toggle">☰</div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="images/mainimage.jpg" alt="CIS Club Banner">
+    <div class="hero-text">
+      <h1>Welcome to DIU CIS Club</h1>
+      <p>Explore our events, gallery, and committee members.</p>
+      <a href="gallery.html" class="btn">View Gallery</a>
+    </div>
+  </section>
+
+  <!-- Gallery Preview -->
+  <section class="home-gallery">
+    <h2>Gallery Preview</h2>
+    <div class="gallery-grid">
+      <img src="images/image1.jpg" alt="">
+      <img src="images/image2.jpg" alt="">
+      <img src="images/image3.jpg" alt="">
+    </div>
+    <a href="gallery.html" class="btn">See All Images</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <script>document.write(new Date().getFullYear());</script> CIS Club. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="login-modal">
+    <div class="login-content">
+      <span id="closeLoginModal">&times;</span>
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+      <p>Don't have an account? <a href="register.html">Register</a></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
